@@ -1,0 +1,72 @@
+# Python
+__pycache__/
+*.py[cod]
+__init__.py
+.gitattributes
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Environnements virtuels
+.venv/
+venv/
+env/
+
+# Logs & config locale
+*.log
+config.json
+.requirements.hash
+
+# Données utilisateur
+data/
+
+# PyInstaller
+dist/
+*.spec
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Test (fichiers audio/image locaux)
+Test/
+
+# Claude Code
+.claude/
+
+# Private machine data must stay local
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+*.p12
+*.pfx
+*.log
+*.dmp
+*.local.*
+*credentials*.json
+*token*.json
+owner.json
+appdata_org.local.txt
+catalogue_base_url.local.txt
+
+# Reproducible generated files stay local
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*client_secret*.json
+cookies*.json
+*.session
